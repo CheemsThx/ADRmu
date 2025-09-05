@@ -1,26 +1,39 @@
-# For PCBs designed using KiCad: http://www.kicad-pcb.org/
-# Format documentation: http://kicad-pcb.org/help/file-formats/
+# Vivado generated artifacts
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.str
+*.jou
+*.log
+.Xil/
 
-# Temporary files
-*.000
-*.bak
-*.bck
-*.kicad_pcb-bak
-*~
-fp-info-cache
-*.kicad_prl
-_autosave-*
+# Project artifacts
+*.xpr
+*.xsr
+*.rpt
+*.dcp
+*.ltx
+
+# Exported hardware
+export/
+
+# SDK/Vitis legacy
+*.sdk/
+
+# Misc
+*.csv
+*.html
 *.tmp
-*.kicad_prl
-*-rescue.lib
-*-save.pro
-*-save.kicad_pcb
-*-backups/
+*.wdb
+*.pb
 
-
-# Netlist files (exported from Eeschema)
-*.net
-
-# Autorouter files (exported from Pcbnew)
-*.dsn
-*.ses
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
