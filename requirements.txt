@@ -1,0 +1,5 @@
+pandas
+matplotlib
+jupyter
+smbus2
+nbconvert
